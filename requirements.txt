@@ -1,0 +1,9 @@
+FastAPI
+uvicorn
+requests
+beautifulsoup4
+pydantic
+httpx
+selectolax
+python-dotenv
+openai
